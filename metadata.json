@@ -1,0 +1,7 @@
+{
+  "name": "San San Pond Sak Wetlands AI Guide",
+  "description": "An interactive AI-powered tour guide for the San San Pond Sak Wetlands. Have a real-time voice conversation with 'Mateo', your guide, and learn about the unique ecosystem, wildlife, and conservation efforts of this vital Ramsar site in Panama.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
